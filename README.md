@@ -39,7 +39,7 @@ InfoSecPython is a page that points to the security tools written in Python, and
 
 &rlm;InfoSecPython صفحة تدل على أدوات أمن المعلومات المكتوبة بلغة بايثون، وليس فيها شيفرة.
 
-أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
+الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
 
 وفي صفحة كل أداة ما تضيفه إلى كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
